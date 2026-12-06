@@ -1,0 +1,1 @@
+this is the sample text file that added from my ubuntu shell to my vs code by using the touch ,status, git add, git commit -m and other common commands that we used on the git
